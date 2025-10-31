@@ -1,0 +1,90 @@
+# ============================================
+# DOMÍNIOS DE NEGÓCIO - BONETTTECH
+# ============================================
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: customer-experience
+  title: Customer Experience
+  description: Domínio de experiência do cliente e interfaces de usuário
+  tags:
+    - domain
+    - customer
+    - frontend
+spec:
+  owner: alliance-product-engineering
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: data-intelligence
+  title: Data & Intelligence
+  description: Domínio de dados, analytics e inteligência artificial
+  tags:
+    - domain
+    - data
+    - ai
+    - ml
+spec:
+  owner: alliance-data-ai
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: platform-services
+  title: Platform Services
+  description: Domínio de infraestrutura, plataforma e serviços compartilhados
+  tags:
+    - domain
+    - platform
+    - infrastructure
+spec:
+  owner: alliance-platform-infrastructure
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: emerging-technologies
+  title: Emerging Technologies
+  description: Domínio de tecnologias emergentes e inovação
+  tags:
+    - domain
+    - innovation
+    - blockchain
+    - iot
+spec:
+  owner: alliance-emerging-tech
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: payments
+  title: Payments
+  description: Domínio de pagamentos e transações financeiras
+  tags:
+    - domain
+    - payments
+    - fintech
+spec:
+  owner: vp-technology
+
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: authentication
+  title: Authentication & Identity
+  description: Domínio de autenticação, autorização e gestão de identidades
+  tags:
+    - domain
+    - auth
+    - identity
+    - security
+spec:
+  owner: tribe-security
